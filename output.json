@@ -1,0 +1,97 @@
+[
+    {
+        "rank": 1,
+        "candidate_name": "Junhao Dong",
+        "resume": "ysrmnrwyrhpp.pdf",
+        "designation": "SOFTWARE ENGINEER",
+        "candidate_type": "Experienced",
+        "experience_years": 5.0,
+        "overall_score": 52.18,
+        "score_breakdown": {
+            "semantic": 17.64,
+            "skills": 9.55,
+            "experience": 15,
+            "education": 5,
+            "certification": 5
+        },
+        "matched_skills": [
+            "AWS",
+            "Docker",
+            "Java"
+        ],
+        "missing_skills": [
+            "Git",
+            "Kafka",
+            "Kubernetes",
+            "Microservices",
+            "MySQL",
+            "REST",
+            "Spring",
+            "Spring Boot"
+        ],
+        "explanation": "Candidate matched 3 of, 11 required skills, has 5.0 years of experience, against a requirement of 4.0 years, Missing skills: Git, Kafka, Kubernetes, Microservices, MySQL, REST, Spring, Spring Boot."
+    },
+    {
+        "rank": 2,
+        "candidate_name": "Jake Ryan",
+        "resume": "syzfjbzwjncs.pdf",
+        "designation": "",
+        "candidate_type": "Experienced",
+        "experience_years": 2.0,
+        "overall_score": 46.56,
+        "score_breakdown": {
+            "semantic": 16.33,
+            "skills": 12.73,
+            "experience": 7.5,
+            "education": 5,
+            "certification": 5
+        },
+        "matched_skills": [
+            "Docker",
+            "Git",
+            "Java",
+            "REST"
+        ],
+        "missing_skills": [
+            "AWS",
+            "Kafka",
+            "Kubernetes",
+            "Microservices",
+            "MySQL",
+            "Spring",
+            "Spring Boot"
+        ],
+        "explanation": "Candidate matched 4 of, 11 required skills, has 2.0 years of experience, against a requirement of 4.0 years, Missing skills: AWS, Kafka, Kubernetes, Microservices, MySQL, Spring, Spring Boot."
+    },
+    {
+        "rank": 3,
+        "candidate_name": "Firstname Lastname",
+        "resume": "npsfpdqnxmbc.pdf",
+        "designation": "",
+        "candidate_type": "Experienced",
+        "experience_years": 2.0,
+        "overall_score": 30.96,
+        "score_breakdown": {
+            "semantic": 13.46,
+            "skills": 0.0,
+            "experience": 7.5,
+            "education": 5,
+            "certification": 5
+        },
+        "matched_skills": [],
+        "missing_skills": [
+            "AWS",
+            "Docker",
+            "Git",
+            "Java",
+            "Kafka",
+            "Kubernetes",
+            "Microservices",
+            "MySQL",
+            "REST",
+            "Spring",
+            "Spring Boot"
+        ],
+        "explanation": "Candidate matched 0 of, 11 required skills, has 2.0 years of experience, against a requirement of 4.0 years, Missing skills: AWS, Docker, Git, Java, Kafka, Kubernetes, Microservices, MySQL, REST, Spring, Spring Boot."
+    }
+]
