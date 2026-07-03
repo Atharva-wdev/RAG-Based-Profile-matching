@@ -1,25 +1,9 @@
-Software Engineer
-
-Required Skills
-
-Java
-Spring Boot
-REST API
-Microservices
-MySQL
-Docker
-Git
-
-Experience
-
-4+ years
-
-Preferred
-
-Kafka
+DevOps Engineer
 
 AWS
-
+Docker
 Kubernetes
+Terraform
+Jenkins
 
-Bachelor of Technology
+5+ Years
